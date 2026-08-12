@@ -95,7 +95,16 @@
   },
   "profile": {
     "title": "My profile",
-    "changePhotoHint": "Click your photo to change it at any time."
+    "changePhotoHint": "Click your photo to change it at any time.",
+    "menuLabel": "Profile menu",
+    "changePicture": "Change profile picture",
+    "viewDetails": "View profile details",
+    "updateDetails": "Update profile details",
+    "updateError": "Could not update the profile.",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "changePasswordSuccess": "Your password has been updated.",
+    "changePasswordError": "Could not change the password."
   },
   "patients": {
     "title": "Patients",

@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { NavLink, Outlet, useNavigate } from 'react-router-dom'
+import { NavLink, Outlet } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useAuth } from '../context/AuthContext'
-import AvatarUpload from './AvatarUpload'
+import ProfileMenu from './ProfileMenu'
 import { MenuIcon } from './ui'
 import logo from '../assets/logo.png'
 
@@ -62,17 +62,11 @@ function LanguageSwitcher() {
 
 export default function Layout() {
   const { t } = useTranslation()
-  const { user, logout, can, refreshUser } = useAuth()
-  const navigate = useNavigate()
+  const { can } = useAuth()
   const [mobileNavOpen, setMobileNavOpen] = useState(false)
 
-  const handleLogout = async () => {
-    await logout()
-    navigate('/login')
-  }
-
   return (
-    <div className="flex min-h-screen bg-gray-50">
+    <div className="flex h-screen overflow-hidden bg-gray-50">
       {mobileNavOpen && (
         <div
           className="fixed inset-0 z-30 bg-black/40 md:hidden"
@@ -123,7 +117,7 @@ export default function Layout() {
         </nav>
       </aside>
 
-      <div className="flex min-w-0 flex-1 flex-col">
+      <div className="flex min-h-0 min-w-0 flex-1 flex-col">
         <header className="flex items-center justify-between border-b border-gray-200 bg-white px-4 py-3 md:px-6">
           <div className="flex items-center gap-3">
             <button
@@ -136,22 +130,7 @@ export default function Layout() {
             </button>
             <LanguageSwitcher />
           </div>
-          <div className="flex items-center gap-4">
-            <NavLink to="/profile" className="flex items-center gap-2">
-              <div className="hidden text-right text-sm sm:block">
-                <div className="font-medium text-gray-800">{user?.name}</div>
-                <div className="text-xs text-gray-500">{user?.roles?.join(', ')}</div>
-              </div>
-              {user && <AvatarUpload userId={user.id} avatarUrl={user.avatar_url} name={user.name} size="sm" onUploaded={refreshUser} />}
-            </NavLink>
-            <button
-              type="button"
-              onClick={handleLogout}
-              className="rounded-md border border-gray-300 px-2 py-1.5 text-sm text-gray-600 hover:bg-gray-100 sm:px-3"
-            >
-              {t('common.logout')}
-            </button>
-          </div>
+          <ProfileMenu />
         </header>
         <main className="flex-1 overflow-y-auto p-4 md:p-6">
           <Outlet />

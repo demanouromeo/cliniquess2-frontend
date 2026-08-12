@@ -95,7 +95,16 @@
   },
   "profile": {
     "title": "Mon profil",
-    "changePhotoHint": "Cliquez sur votre photo pour la changer à tout moment."
+    "changePhotoHint": "Cliquez sur votre photo pour la changer à tout moment.",
+    "menuLabel": "Menu du profil",
+    "changePicture": "Changer la photo de profil",
+    "viewDetails": "Voir les détails du profil",
+    "updateDetails": "Modifier les détails du profil",
+    "updateError": "Impossible de mettre à jour le profil.",
+    "changePassword": "Changer le mot de passe",
+    "currentPassword": "Mot de passe actuel",
+    "changePasswordSuccess": "Votre mot de passe a été mis à jour.",
+    "changePasswordError": "Impossible de changer le mot de passe."
   },
   "patients": {
     "title": "Patients",

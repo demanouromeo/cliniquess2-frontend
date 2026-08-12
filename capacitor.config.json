@@ -1,0 +1,12 @@
+{
+  "appId": "com.dmsacad.cliniquess",
+  "appName": "Cliniques Sainte Sylvie",
+  "webDir": "dist",
+  "server": {
+    "hostname": "cliniquess.dmsacad.com",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
