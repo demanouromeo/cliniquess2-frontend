@@ -32,6 +32,7 @@
     "actions": "Actions",
     "status": "Statut",
     "logout": "Déconnexion",
+    "menu": "Menu",
     "back": "Retour",
     "confirmDelete": "Confirmer la suppression ?",
     "noResults": "Aucun résultat"

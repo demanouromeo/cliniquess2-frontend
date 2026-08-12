@@ -123,7 +123,7 @@ export default function AntenatalVisitsPage() {
 
       <SearchInput placeholder={t('common.search')} value={search} onChange={(e) => setSearch(e.target.value)} />
 
-      <div className="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
+      <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white shadow-sm">
         <table className="w-full text-sm">
           <thead className="bg-gray-50 text-left text-xs uppercase text-gray-500">
             <tr>
