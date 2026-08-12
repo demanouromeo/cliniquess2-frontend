@@ -1,0 +1,423 @@
+{
+  "app": {
+    "name": "Cliniques Sainte Sylvie"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "patients": "Patients",
+    "appointments": "Appointments",
+    "consultations": "Consultations",
+    "services": "Services",
+    "billing": "Billing",
+    "users": "Staff",
+    "admissions": "Admissions",
+    "wards": "Wards & beds",
+    "laboratory": "Laboratory",
+    "imaging": "Imaging",
+    "pharmacy": "Pharmacy",
+    "prescriptions": "Prescriptions",
+    "antenatalVisits": "Antenatal care",
+    "deliveries": "Deliveries",
+    "reports": "Reports"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "add": "Add",
+    "close": "Close",
+    "loading": "Loading…",
+    "actions": "Actions",
+    "status": "Status",
+    "logout": "Logout",
+    "back": "Back",
+    "confirmDelete": "Confirm deletion?",
+    "noResults": "No results"
+  },
+  "auth": {
+    "login": "Login",
+    "email": "Email address",
+    "password": "Password",
+    "loginButton": "Sign in",
+    "loginError": "Invalid credentials",
+    "rememberMe": "Remember me",
+    "forgotPasswordLink": "Forgot password?",
+    "forgotPasswordTitle": "Forgot password",
+    "forgotPasswordInstructions": "Enter your email address and we'll send you a reset link.",
+    "forgotPasswordButton": "Send reset link",
+    "forgotPasswordSuccess": "If an account exists for that address, a reset email has been sent.",
+    "backToLogin": "Back to login",
+    "resetPasswordTitle": "Reset password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "resetPasswordButton": "Reset password",
+    "resetPasswordSuccess": "Your password has been reset. You can now sign in.",
+    "resetPasswordError": "This reset link is invalid or has expired.",
+    "resetPasswordInvalidLink": "Invalid reset link.",
+    "passwordMismatch": "Passwords do not match."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "patientsTotal": "Registered patients",
+    "appointmentsToday": "Appointments today",
+    "appointmentsUpcoming": "Upcoming appointments",
+    "revenueToday": "Today's revenue",
+    "invoicesUnpaid": "Unpaid invoices",
+    "nextAppointments": "Next appointments",
+    "outpatientSection": "Outpatient care & billing",
+    "inpatientSection": "Inpatient, maternity & clinical support",
+    "bedsOccupancy": "Bed occupancy",
+    "admissionsActive": "Active admissions",
+    "labOrdersPending": "Pending lab orders",
+    "imagingOrdersPending": "Pending imaging orders",
+    "medicationsLowStock": "Low-stock medications",
+    "deliveriesThisMonth": "Deliveries this month",
+    "charts": {
+      "patientsMonthly": "New patients (last 12 months)",
+      "appointmentsMonthly": "Appointments by month and status",
+      "revenueMonthly": "Revenue collected by month",
+      "bedsByWard": "Bed occupancy by ward",
+      "admissionsDeliveries": "Admissions & deliveries by month",
+      "labImaging": "Lab & imaging orders by month",
+      "medicationsStock": "Medications closest to running out",
+      "admissions": "Admissions",
+      "deliveries": "Deliveries",
+      "labOrders": "Lab orders",
+      "imagingOrders": "Imaging orders",
+      "available": "Available",
+      "occupied": "Occupied",
+      "stockQuantity": "Stock",
+      "lowStockThreshold": "Low-stock threshold"
+    }
+  },
+  "profile": {
+    "title": "My profile",
+    "changePhotoHint": "Click your photo to change it at any time."
+  },
+  "patients": {
+    "title": "Patients",
+    "new": "New patient",
+    "avatar": "Photo",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "sex": "Sex",
+    "dateOfBirth": "Date of birth",
+    "patientNumber": "Patient no.",
+    "csuNumber": "CSU no.",
+    "cnpsNumber": "CNPS no.",
+    "address": "Address",
+    "allergies": "Allergies",
+    "medicalHistory": "Medical history",
+    "emergencyContactName": "Emergency contact",
+    "emergencyContactPhone": "Contact phone",
+    "male": "Male",
+    "female": "Female"
+  },
+  "appointments": {
+    "title": "Appointments",
+    "new": "New appointment",
+    "patient": "Patient",
+    "doctor": "Doctor",
+    "scheduledAt": "Date & time",
+    "reason": "Reason",
+    "notes": "Notes",
+    "status": {
+      "scheduled": "Scheduled",
+      "confirmed": "Confirmed",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "no_show": "No-show"
+    }
+  },
+  "consultations": {
+    "title": "Consultations",
+    "new": "New consultation",
+    "visitDate": "Visit date",
+    "chiefComplaint": "Chief complaint",
+    "temperature": "Temperature (°C)",
+    "bloodPressure": "Blood pressure",
+    "pulse": "Pulse (bpm)",
+    "weight": "Weight (kg)",
+    "height": "Height (cm)",
+    "notes": "Clinical notes",
+    "diagnosis": "Diagnosis",
+    "prescription": "Prescription"
+  },
+  "services": {
+    "title": "Services",
+    "new": "New service",
+    "code": "Code",
+    "name": "Name",
+    "category": "Category",
+    "price": "Price"
+  },
+  "billing": {
+    "title": "Billing",
+    "new": "New invoice",
+    "invoiceNumber": "Invoice no.",
+    "patient": "Patient",
+    "total": "Total",
+    "amountPaid": "Paid",
+    "balanceDue": "Balance due",
+    "items": "Items",
+    "addItem": "Add item",
+    "description": "Description",
+    "quantity": "Qty",
+    "unitPrice": "Unit price",
+    "recordPayment": "Record payment",
+    "amount": "Amount",
+    "method": "Payment method",
+    "cash": "Cash",
+    "downloadPdf": "Download PDF",
+    "status": {
+      "unpaid": "Unpaid",
+      "partial": "Partial",
+      "paid": "Paid",
+      "cancelled": "Cancelled"
+    }
+  },
+  "users": {
+    "title": "Staff",
+    "new": "New user",
+    "avatar": "Photo",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "active": "Active",
+    "newPassword": "New password (optional)",
+    "activate": "Activate",
+    "deactivate": "Deactivate",
+    "deleteConfirm": "Permanently delete {{name}}? This action cannot be undone."
+  },
+  "wards": {
+    "title": "Wards & beds",
+    "new": "New ward",
+    "code": "Code",
+    "name": "Name",
+    "description": "Description",
+    "beds": "Beds",
+    "manageBeds": "Manage beds",
+    "newBed": "New bed",
+    "bedCode": "Bed code",
+    "status": {
+      "available": "Available",
+      "occupied": "Occupied",
+      "maintenance": "Maintenance",
+      "out_of_service": "Out of service"
+    }
+  },
+  "admissions": {
+    "title": "Admissions",
+    "new": "New admission",
+    "patient": "Patient",
+    "bed": "Bed",
+    "admittingDoctor": "Admitting doctor",
+    "reason": "Reason",
+    "diagnosis": "Diagnosis",
+    "admittedAt": "Admission date",
+    "dischargedAt": "Discharge date",
+    "dischargeSummary": "Discharge summary",
+    "discharge": "Discharge patient",
+    "notes": "Progress notes",
+    "addNote": "Add note",
+    "note": "Note",
+    "status": {
+      "active": "Active",
+      "discharged": "Discharged"
+    }
+  },
+  "laboratory": {
+    "title": "Laboratory",
+    "new": "New order",
+    "patient": "Patient",
+    "tests": "Tests",
+    "orderedAt": "Order date",
+    "orderedBy": "Ordered by",
+    "collect": "Mark collected",
+    "cancel": "Cancel",
+    "enterResults": "Enter results",
+    "resultValue": "Result",
+    "resultFlag": "Flag",
+    "resultNotes": "Notes",
+    "referenceRange": "Reference range",
+    "catalog": "Test catalog",
+    "code": "Code",
+    "name": "Name",
+    "sampleType": "Sample type",
+    "price": "Price",
+    "flag": {
+      "normal": "Normal",
+      "abnormal": "Abnormal"
+    },
+    "status": {
+      "ordered": "Ordered",
+      "collected": "Collected",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "imaging": {
+    "title": "Imaging",
+    "new": "New order",
+    "patient": "Patient",
+    "exams": "Exams",
+    "orderedAt": "Order date",
+    "cancel": "Cancel",
+    "enterResults": "Enter report",
+    "reportText": "Report",
+    "attachment": "Attachment",
+    "viewAttachment": "View attachment",
+    "catalog": "Exam catalog",
+    "code": "Code",
+    "name": "Name",
+    "modality": "Modality",
+    "price": "Price",
+    "status": {
+      "ordered": "Ordered",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "pharmacy": {
+    "title": "Pharmacy",
+    "new": "New medication",
+    "code": "Code",
+    "name": "Name",
+    "form": "Form",
+    "unit": "Unit",
+    "price": "Price",
+    "stock": "Stock",
+    "lowStockThreshold": "Low-stock threshold",
+    "expiryDate": "Expiry date",
+    "lowStock": "Low stock",
+    "stockMovement": "Stock movement",
+    "movementType": "Movement type",
+    "quantity": "Quantity",
+    "note": "Note",
+    "type": {
+      "purchase_in": "Purchase",
+      "adjustment_in": "Adjustment (in)",
+      "adjustment_out": "Adjustment (out)",
+      "dispense_out": "Dispensing"
+    }
+  },
+  "prescriptions": {
+    "title": "Prescriptions",
+    "new": "New prescription",
+    "patient": "Patient",
+    "medication": "Medication",
+    "dosage": "Dosage",
+    "quantity": "Quantity",
+    "items": "Medications",
+    "addItem": "Add medication",
+    "viewMedications": "View prescribed medications",
+    "prescribedAt": "Prescribed on",
+    "prescribedBy": "Prescriber",
+    "notes": "Notes",
+    "cancel": "Cancel",
+    "dispense": "Dispense",
+    "quantityPrescribed": "Qty prescribed",
+    "quantityDispensed": "Qty dispensed",
+    "quantityRemaining": "Remaining",
+    "quantityToDispense": "Quantity to dispense",
+    "status": {
+      "pending": "Pending",
+      "partially_dispensed": "Partially dispensed",
+      "dispensed": "Dispensed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "antenatalVisits": {
+    "title": "Antenatal care",
+    "new": "New visit",
+    "patient": "Patient",
+    "visitDate": "Visit date",
+    "gestationalAge": "Gestational age (weeks)",
+    "weight": "Weight (kg)",
+    "bloodPressure": "Blood pressure",
+    "fundalHeight": "Fundal height (cm)",
+    "fetalHeartbeat": "Fetal heartbeat",
+    "nextVisitDate": "Next visit",
+    "notes": "Notes",
+    "recordedBy": "Recorded by",
+    "heartbeat": {
+      "present": "Present",
+      "absent": "Absent",
+      "not_checked": "Not checked"
+    }
+  },
+  "deliveries": {
+    "title": "Deliveries",
+    "new": "New delivery",
+    "patient": "Patient",
+    "admission": "Linked admission",
+    "deliveryDate": "Delivery date",
+    "mode": "Delivery mode",
+    "outcome": "Outcome",
+    "complications": "Complications",
+    "attendedBy": "Attended by",
+    "notes": "Notes",
+    "newborns": "Newborns",
+    "addNewborn": "Add newborn",
+    "newbornName": "First name",
+    "sex": "Sex",
+    "birthWeight": "Birth weight (g)",
+    "apgar1": "Apgar 1 min",
+    "apgar5": "Apgar 5 min",
+    "newbornStatus": "Status",
+    "male": "Male",
+    "female": "Female",
+    "mode_options": {
+      "vaginal": "Vaginal",
+      "c_section": "C-section",
+      "assisted": "Assisted"
+    },
+    "outcome_options": {
+      "live_birth": "Live birth",
+      "stillbirth": "Stillbirth",
+      "miscarriage": "Miscarriage"
+    },
+    "status_options": {
+      "alive": "Alive",
+      "deceased": "Deceased"
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "from": "From",
+    "to": "To",
+    "exportCsv": "Export CSV",
+    "exportPdf": "Export PDF",
+    "tabs": {
+      "revenue": "Revenue",
+      "patients": "Patients",
+      "appointments": "Appointments",
+      "clinicalActivity": "Clinical activity",
+      "inventory": "Inventory"
+    },
+    "columns": {
+      "date": "Date",
+      "total": "Total",
+      "paymentsCount": "Payments",
+      "registeredAt": "Registered on",
+      "totalQuantity": "Total quantity",
+      "movementCount": "Movements"
+    },
+    "revenue": {
+      "totalAmount": "Total collected",
+      "paymentCount": "Number of payments"
+    },
+    "patients": {
+      "total": "Total registrations"
+    },
+    "inventory": {
+      "totalIn": "Total in",
+      "totalOut": "Total out",
+      "medicationsMoved": "Medications affected"
+    }
+  }
+}

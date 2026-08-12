@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, Roboto, sans-serif;
+
+  --color-brand-green-50: #eefbf3;
+  --color-brand-green-100: #d5f5e0;
+  --color-brand-green-500: #1f9d55;
+  --color-brand-green-600: #17803f;
+  --color-brand-green-700: #146534;
+
+  --color-brand-magenta-50: #fdf2fa;
+  --color-brand-magenta-100: #fbdff2;
+  --color-brand-magenta-500: #c0389c;
+  --color-brand-magenta-600: #a12b81;
+
+  --color-brand-blue-500: #2f6fed;
+  --color-brand-blue-600: #2557c4;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background-color: #f7f6f2;
+  color: #1c2620;
+}
+
+/* Login page background slideshow: 8 images crossfade + slow zoom in a loop.
+   Each <img> uses the same animation with a negative delay offset so, at any
+   moment, exactly one image sits inside its "visible" window (classic
+   phase-shifted crossfade technique) — no JS timer needed. */
+@keyframes login-slide-fade {
+  0% { opacity: 0; }
+  2% { opacity: 1; }
+  10.5% { opacity: 1; }
+  12.5% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+@keyframes login-slide-zoom {
+  0% { transform: scale(1); }
+  12.5% { transform: scale(1.08); }
+  100% { transform: scale(1.08); }
+}
+
+.login-bg-slide {
+  animation: login-slide-fade 48s infinite, login-slide-zoom 48s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-bg-slide {
+    animation: none;
+    opacity: 0;
+  }
+  .login-bg-slide:first-child {
+    opacity: 1;
+  }
+}

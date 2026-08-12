@@ -1,0 +1,423 @@
+{
+  "app": {
+    "name": "Cliniques Sainte Sylvie"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "patients": "Patients",
+    "appointments": "Rendez-vous",
+    "consultations": "Consultations",
+    "services": "Prestations",
+    "billing": "Facturation",
+    "users": "Personnel",
+    "admissions": "Hospitalisations",
+    "wards": "Services & lits",
+    "laboratory": "Laboratoire",
+    "imaging": "Imagerie",
+    "pharmacy": "Pharmacie",
+    "prescriptions": "Prescriptions",
+    "antenatalVisits": "Suivi prénatal",
+    "deliveries": "Accouchements",
+    "reports": "Rapports"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "search": "Rechercher",
+    "add": "Ajouter",
+    "close": "Fermer",
+    "loading": "Chargement…",
+    "actions": "Actions",
+    "status": "Statut",
+    "logout": "Déconnexion",
+    "back": "Retour",
+    "confirmDelete": "Confirmer la suppression ?",
+    "noResults": "Aucun résultat"
+  },
+  "auth": {
+    "login": "Connexion",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "loginButton": "Se connecter",
+    "loginError": "Identifiants incorrects",
+    "rememberMe": "Se souvenir de moi",
+    "forgotPasswordLink": "Mot de passe oublié ?",
+    "forgotPasswordTitle": "Mot de passe oublié",
+    "forgotPasswordInstructions": "Saisissez votre adresse e-mail, nous vous enverrons un lien de réinitialisation.",
+    "forgotPasswordButton": "Envoyer le lien",
+    "forgotPasswordSuccess": "Si un compte existe avec cette adresse, un e-mail de réinitialisation a été envoyé.",
+    "backToLogin": "Retour à la connexion",
+    "resetPasswordTitle": "Réinitialiser le mot de passe",
+    "newPassword": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "resetPasswordButton": "Réinitialiser",
+    "resetPasswordSuccess": "Votre mot de passe a été réinitialisé. Vous pouvez maintenant vous connecter.",
+    "resetPasswordError": "Ce lien de réinitialisation est invalide ou a expiré.",
+    "resetPasswordInvalidLink": "Lien de réinitialisation invalide.",
+    "passwordMismatch": "Les mots de passe ne correspondent pas."
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "patientsTotal": "Patients enregistrés",
+    "appointmentsToday": "Rendez-vous aujourd'hui",
+    "appointmentsUpcoming": "Rendez-vous à venir",
+    "revenueToday": "Recettes du jour",
+    "invoicesUnpaid": "Factures impayées",
+    "nextAppointments": "Prochains rendez-vous",
+    "outpatientSection": "Soins ambulatoires & facturation",
+    "inpatientSection": "Hospitalisation, maternité & plateau technique",
+    "bedsOccupancy": "Occupation des lits",
+    "admissionsActive": "Hospitalisations en cours",
+    "labOrdersPending": "Analyses en attente",
+    "imagingOrdersPending": "Examens en attente",
+    "medicationsLowStock": "Médicaments en stock bas",
+    "deliveriesThisMonth": "Accouchements ce mois-ci",
+    "charts": {
+      "patientsMonthly": "Nouveaux patients (12 derniers mois)",
+      "appointmentsMonthly": "Rendez-vous par mois et par statut",
+      "revenueMonthly": "Recettes encaissées par mois",
+      "bedsByWard": "Occupation des lits par service",
+      "admissionsDeliveries": "Hospitalisations & accouchements par mois",
+      "labImaging": "Analyses & examens d'imagerie par mois",
+      "medicationsStock": "Médicaments les plus proches de la rupture",
+      "admissions": "Hospitalisations",
+      "deliveries": "Accouchements",
+      "labOrders": "Analyses",
+      "imagingOrders": "Examens d'imagerie",
+      "available": "Disponibles",
+      "occupied": "Occupés",
+      "stockQuantity": "Stock",
+      "lowStockThreshold": "Seuil d'alerte"
+    }
+  },
+  "profile": {
+    "title": "Mon profil",
+    "changePhotoHint": "Cliquez sur votre photo pour la changer à tout moment."
+  },
+  "patients": {
+    "title": "Patients",
+    "new": "Nouveau patient",
+    "avatar": "Photo",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "fullName": "Nom complet",
+    "phone": "Téléphone",
+    "sex": "Sexe",
+    "dateOfBirth": "Date de naissance",
+    "patientNumber": "N° patient",
+    "csuNumber": "N° CSU",
+    "cnpsNumber": "N° CNPS",
+    "address": "Adresse",
+    "allergies": "Allergies",
+    "medicalHistory": "Antécédents médicaux",
+    "emergencyContactName": "Contact d'urgence",
+    "emergencyContactPhone": "Téléphone du contact",
+    "male": "Masculin",
+    "female": "Féminin"
+  },
+  "appointments": {
+    "title": "Rendez-vous",
+    "new": "Nouveau rendez-vous",
+    "patient": "Patient",
+    "doctor": "Médecin",
+    "scheduledAt": "Date et heure",
+    "reason": "Motif",
+    "notes": "Notes",
+    "status": {
+      "scheduled": "Planifié",
+      "confirmed": "Confirmé",
+      "completed": "Terminé",
+      "cancelled": "Annulé",
+      "no_show": "Absent"
+    }
+  },
+  "consultations": {
+    "title": "Consultations",
+    "new": "Nouvelle consultation",
+    "visitDate": "Date de la visite",
+    "chiefComplaint": "Motif de consultation",
+    "temperature": "Température (°C)",
+    "bloodPressure": "Tension artérielle",
+    "pulse": "Pouls (bpm)",
+    "weight": "Poids (kg)",
+    "height": "Taille (cm)",
+    "notes": "Notes cliniques",
+    "diagnosis": "Diagnostic",
+    "prescription": "Prescription"
+  },
+  "services": {
+    "title": "Prestations",
+    "new": "Nouvelle prestation",
+    "code": "Code",
+    "name": "Désignation",
+    "category": "Catégorie",
+    "price": "Prix"
+  },
+  "billing": {
+    "title": "Facturation",
+    "new": "Nouvelle facture",
+    "invoiceNumber": "N° facture",
+    "patient": "Patient",
+    "total": "Total",
+    "amountPaid": "Payé",
+    "balanceDue": "Solde dû",
+    "items": "Articles",
+    "addItem": "Ajouter un article",
+    "description": "Description",
+    "quantity": "Qté",
+    "unitPrice": "Prix unitaire",
+    "recordPayment": "Enregistrer un paiement",
+    "amount": "Montant",
+    "method": "Moyen de paiement",
+    "cash": "Espèces",
+    "downloadPdf": "Télécharger le PDF",
+    "status": {
+      "unpaid": "Impayée",
+      "partial": "Partielle",
+      "paid": "Payée",
+      "cancelled": "Annulée"
+    }
+  },
+  "users": {
+    "title": "Personnel",
+    "new": "Nouvel utilisateur",
+    "avatar": "Photo",
+    "name": "Nom",
+    "email": "E-mail",
+    "role": "Rôle",
+    "active": "Actif",
+    "newPassword": "Nouveau mot de passe (optionnel)",
+    "activate": "Activer",
+    "deactivate": "Désactiver",
+    "deleteConfirm": "Supprimer définitivement {{name}} ? Cette action est irréversible."
+  },
+  "wards": {
+    "title": "Services & lits",
+    "new": "Nouveau service",
+    "code": "Code",
+    "name": "Désignation",
+    "description": "Description",
+    "beds": "Lits",
+    "manageBeds": "Gérer les lits",
+    "newBed": "Nouveau lit",
+    "bedCode": "Code du lit",
+    "status": {
+      "available": "Disponible",
+      "occupied": "Occupé",
+      "maintenance": "Maintenance",
+      "out_of_service": "Hors service"
+    }
+  },
+  "admissions": {
+    "title": "Hospitalisations",
+    "new": "Nouvelle admission",
+    "patient": "Patient",
+    "bed": "Lit",
+    "admittingDoctor": "Médecin admettant",
+    "reason": "Motif",
+    "diagnosis": "Diagnostic",
+    "admittedAt": "Date d'admission",
+    "dischargedAt": "Date de sortie",
+    "dischargeSummary": "Résumé de sortie",
+    "discharge": "Sortie du patient",
+    "notes": "Notes de suivi",
+    "addNote": "Ajouter une note",
+    "note": "Note",
+    "status": {
+      "active": "En cours",
+      "discharged": "Sortie"
+    }
+  },
+  "laboratory": {
+    "title": "Laboratoire",
+    "new": "Nouvelle analyse",
+    "patient": "Patient",
+    "tests": "Analyses",
+    "orderedAt": "Date de la demande",
+    "orderedBy": "Demandé par",
+    "collect": "Marquer prélevé",
+    "cancel": "Annuler",
+    "enterResults": "Saisir les résultats",
+    "resultValue": "Résultat",
+    "resultFlag": "Interprétation",
+    "resultNotes": "Remarques",
+    "referenceRange": "Valeurs de référence",
+    "catalog": "Catalogue des analyses",
+    "code": "Code",
+    "name": "Désignation",
+    "sampleType": "Type de prélèvement",
+    "price": "Prix",
+    "flag": {
+      "normal": "Normal",
+      "abnormal": "Anormal"
+    },
+    "status": {
+      "ordered": "Demandée",
+      "collected": "Prélevée",
+      "completed": "Terminée",
+      "cancelled": "Annulée"
+    }
+  },
+  "imaging": {
+    "title": "Imagerie",
+    "new": "Nouvel examen",
+    "patient": "Patient",
+    "exams": "Examens",
+    "orderedAt": "Date de la demande",
+    "cancel": "Annuler",
+    "enterResults": "Saisir le compte-rendu",
+    "reportText": "Compte-rendu",
+    "attachment": "Pièce jointe",
+    "viewAttachment": "Voir la pièce jointe",
+    "catalog": "Catalogue des examens",
+    "code": "Code",
+    "name": "Désignation",
+    "modality": "Modalité",
+    "price": "Prix",
+    "status": {
+      "ordered": "Demandé",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    }
+  },
+  "pharmacy": {
+    "title": "Pharmacie",
+    "new": "Nouveau médicament",
+    "code": "Code",
+    "name": "Désignation",
+    "form": "Forme",
+    "unit": "Unité",
+    "price": "Prix",
+    "stock": "Stock",
+    "lowStockThreshold": "Seuil d'alerte",
+    "expiryDate": "Date de péremption",
+    "lowStock": "Stock bas",
+    "stockMovement": "Mouvement de stock",
+    "movementType": "Type de mouvement",
+    "quantity": "Quantité",
+    "note": "Remarque",
+    "type": {
+      "purchase_in": "Approvisionnement",
+      "adjustment_in": "Ajustement (entrée)",
+      "adjustment_out": "Ajustement (sortie)",
+      "dispense_out": "Dispensation"
+    }
+  },
+  "prescriptions": {
+    "title": "Prescriptions",
+    "new": "Nouvelle prescription",
+    "patient": "Patient",
+    "medication": "Médicament",
+    "dosage": "Posologie",
+    "quantity": "Quantité",
+    "items": "Médicaments",
+    "addItem": "Ajouter un médicament",
+    "viewMedications": "Voir les médicaments prescrits",
+    "prescribedAt": "Date de prescription",
+    "prescribedBy": "Prescripteur",
+    "notes": "Notes",
+    "cancel": "Annuler",
+    "dispense": "Dispenser",
+    "quantityPrescribed": "Qté prescrite",
+    "quantityDispensed": "Qté dispensée",
+    "quantityRemaining": "Reste à dispenser",
+    "quantityToDispense": "Quantité à dispenser",
+    "status": {
+      "pending": "En attente",
+      "partially_dispensed": "Partiellement dispensée",
+      "dispensed": "Dispensée",
+      "cancelled": "Annulée"
+    }
+  },
+  "antenatalVisits": {
+    "title": "Suivi prénatal",
+    "new": "Nouvelle visite",
+    "patient": "Patiente",
+    "visitDate": "Date de la visite",
+    "gestationalAge": "Âge gestationnel (semaines)",
+    "weight": "Poids (kg)",
+    "bloodPressure": "Tension artérielle",
+    "fundalHeight": "Hauteur utérine (cm)",
+    "fetalHeartbeat": "Bruits du cœur fœtal",
+    "nextVisitDate": "Prochaine visite",
+    "notes": "Notes",
+    "recordedBy": "Enregistré par",
+    "heartbeat": {
+      "present": "Présents",
+      "absent": "Absents",
+      "not_checked": "Non vérifiés"
+    }
+  },
+  "deliveries": {
+    "title": "Accouchements",
+    "new": "Nouvel accouchement",
+    "patient": "Patiente",
+    "admission": "Hospitalisation liée",
+    "deliveryDate": "Date d'accouchement",
+    "mode": "Mode d'accouchement",
+    "outcome": "Issue",
+    "complications": "Complications",
+    "attendedBy": "Praticien",
+    "notes": "Notes",
+    "newborns": "Nouveau-nés",
+    "addNewborn": "Ajouter un nouveau-né",
+    "newbornName": "Prénom",
+    "sex": "Sexe",
+    "birthWeight": "Poids de naissance (g)",
+    "apgar1": "Apgar 1 min",
+    "apgar5": "Apgar 5 min",
+    "newbornStatus": "État",
+    "male": "Masculin",
+    "female": "Féminin",
+    "mode_options": {
+      "vaginal": "Voie basse",
+      "c_section": "Césarienne",
+      "assisted": "Assisté"
+    },
+    "outcome_options": {
+      "live_birth": "Naissance vivante",
+      "stillbirth": "Mort-né",
+      "miscarriage": "Fausse couche"
+    },
+    "status_options": {
+      "alive": "Vivant",
+      "deceased": "Décédé"
+    }
+  },
+  "reports": {
+    "title": "Rapports",
+    "from": "Du",
+    "to": "Au",
+    "exportCsv": "Exporter en CSV",
+    "exportPdf": "Exporter en PDF",
+    "tabs": {
+      "revenue": "Revenus",
+      "patients": "Patients",
+      "appointments": "Rendez-vous",
+      "clinicalActivity": "Activité clinique",
+      "inventory": "Stock"
+    },
+    "columns": {
+      "date": "Date",
+      "total": "Total",
+      "paymentsCount": "Nb paiements",
+      "registeredAt": "Date d'inscription",
+      "totalQuantity": "Quantité totale",
+      "movementCount": "Mouvements"
+    },
+    "revenue": {
+      "totalAmount": "Total encaissé",
+      "paymentCount": "Nombre de paiements"
+    },
+    "patients": {
+      "total": "Total inscriptions"
+    },
+    "inventory": {
+      "totalIn": "Total entrées",
+      "totalOut": "Total sorties",
+      "medicationsMoved": "Médicaments concernés"
+    }
+  }
+}
