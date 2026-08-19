@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Politique de confidentialité — Cliniques Sainte Sylvie</title>
+<link rel="icon" href="/favicon.png" />
+<style>
+  :root {
+    --green: #17803f;
+    --green-light: #eefbf3;
+    --green-mid: #1f9d55;
+    --magenta: #a12b81;
+    --magenta-light: #fdf2fa;
+    --blue: #2557c4;
+    --ink: #1b2430;
+    --ink-soft: #4b5563;
+    --line: #e5e7eb;
+    --paper: #ffffff;
+    --bg: #f7f8f6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, Roboto, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: var(--blue); }
+
+  header {
+    background: linear-gradient(120deg, var(--green) 0%, var(--green-mid) 55%, var(--magenta) 130%);
+    color: #fff;
+    padding: 2.5rem 1.5rem 3.5rem;
+  }
+  .header-inner {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  .clinic-name {
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin: 0 0 0.5rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin: 0 0 0.4rem;
+    font-weight: 700;
+  }
+  .subtitle {
+    margin: 0;
+    opacity: 0.92;
+    font-size: 0.95rem;
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    margin-top: 1.5rem;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 999px;
+    padding: 3px;
+  }
+  .lang-toggle button {
+    border: none;
+    background: transparent;
+    color: #fff;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: #fff;
+    color: var(--green);
+  }
+
+  main {
+    max-width: 780px;
+    margin: -2rem auto 3rem;
+    background: var(--paper);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(15, 40, 25, 0.08);
+    padding: 2.25rem 2rem 2.5rem;
+    position: relative;
+  }
+
+  .updated {
+    display: inline-block;
+    background: var(--green-light);
+    color: var(--green);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 1.75rem;
+  }
+
+  section { margin-bottom: 2rem; }
+  section:last-of-type { margin-bottom: 0; }
+
+  h2 {
+    font-size: 1.15rem;
+    color: var(--green);
+    margin: 0 0 0.6rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+  h2 .num {
+    color: var(--magenta);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.9rem;
+  }
+  p { margin: 0 0 0.75rem; color: var(--ink-soft); }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 0.75rem; padding-left: 1.25rem; color: var(--ink-soft); }
+  li { margin-bottom: 0.3rem; }
+  strong { color: var(--ink); }
+
+  .contact-card {
+    background: var(--magenta-light);
+    border: 1px solid #f3d7ea;
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+    margin-top: 0.5rem;
+  }
+  .contact-card p { color: var(--ink); margin: 0.2rem 0; }
+
+  footer {
+    max-width: 780px;
+    margin: 0 auto 3rem;
+    padding: 0 2rem;
+    text-align: center;
+    color: #8a93a3;
+    font-size: 0.8rem;
+  }
+
+  [data-lang="en"] { display: none; }
+
+  @media (max-width: 600px) {
+    header { padding: 2rem 1.25rem 3rem; }
+    main { margin: -1.75rem 1rem 2.5rem; padding: 1.75rem 1.25rem 2rem; border-radius: 12px; }
+    h1 { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <p class="clinic-name">Cliniques Sainte Sylvie</p>
+    <h1 data-lang="fr">Politique de confidentialité</h1>
+    <h1 data-lang="en">Privacy Policy</h1>
+    <p class="subtitle" data-lang="fr">Application de gestion clinique — Cliniques Sainte Sylvie, Yaoundé, Cameroun</p>
+    <p class="subtitle" data-lang="en">Clinic management application — Cliniques Sainte Sylvie, Yaoundé, Cameroon</p>
+
+    <div class="lang-toggle" role="group" aria-label="Langue / Language">
+      <button type="button" data-set-lang="fr" class="active">Français</button>
+      <button type="button" data-set-lang="en">English</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <span class="updated" data-lang="fr">Dernière mise à jour : 12 août 2026</span>
+  <span class="updated" data-lang="en">Last updated: August 12, 2026</span>
+
+  <!-- FR -->
+  <div data-lang="fr">
+    <section>
+      <p>
+        Cliniques Sainte Sylvie (« la Clinique », « nous ») exploite une application interne de gestion clinique
+        utilisée par le personnel médical et administratif pour la prise en charge des patients (consultations,
+        hospitalisation, maternité, chirurgie, laboratoire, imagerie, pharmacie et facturation). Cette politique
+        explique quelles données sont traitées par l'application, comment elles sont utilisées, conservées et
+        protégées.
+      </p>
+      <p>
+        Cette application n'est pas un portail public : elle est utilisée exclusivement par le personnel autorisé
+        de la Clinique. Les patients n'y créent pas de compte eux-mêmes ; leurs données sont saisies et gérées par
+        le personnel dans le cadre de leur prise en charge.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">1.</span> Données que nous traitons</h2>
+      <p><strong>Données des patients</strong></p>
+      <ul>
+        <li>Identité et coordonnées (nom, date de naissance, sexe, téléphone, adresse)</li>
+        <li>Numéros d'assurance/prestations (CNPS, Couverture Santé Universelle — CSU) lorsque applicables</li>
+        <li>Dossier clinique : consultations, diagnostics, ordonnances, séjours hospitaliers, dossiers de maternité
+          (visites prénatales, accouchements, nouveau-nés), résultats de laboratoire et d'imagerie</li>
+        <li>Informations de facturation et de paiement (factures, paiements, mode de règlement)</li>
+        <li>Photo de profil du patient (facultative, ajoutée par le personnel)</li>
+      </ul>
+      <p><strong>Données du personnel</strong></p>
+      <ul>
+        <li>Identité, coordonnées, rôle/fonction au sein de la Clinique</li>
+        <li>Identifiants de connexion et mot de passe (stocké de façon chiffrée, jamais en clair)</li>
+        <li>Photo de profil (facultative, modifiable par l'utilisateur lui-même)</li>
+      </ul>
+      <p><strong>Données techniques</strong></p>
+      <ul>
+        <li>Cookie de session nécessaire à la connexion sécurisée à l'application</li>
+        <li>Journaux techniques (horodatage des actions) à des fins de sécurité et de traçabilité clinique</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">2.</span> Finalités du traitement</h2>
+      <p>Les données sont utilisées exclusivement pour :</p>
+      <ul>
+        <li>Assurer la prise en charge médicale des patients (consultation, hospitalisation, maternité, chirurgie,
+          laboratoire, imagerie, pharmacie)</li>
+        <li>Gérer la facturation et les paiements</li>
+        <li>Administrer les comptes et rôles du personnel</li>
+        <li>Produire des statistiques internes et rapports d'activité de la Clinique</li>
+        <li>Assurer la sécurité, la traçabilité et la conformité réglementaire des dossiers</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3.</span> Conservation et sécurité</h2>
+      <p>
+        Les données sont stockées dans une base de données sécurisée, accessible uniquement au personnel authentifié
+        selon son rôle (réceptionniste, infirmier, médecin, pharmacien, technicien de laboratoire/imagerie, caissier,
+        gestionnaire, administrateur). L'accès à chaque module est restreint par un système de permissions basé sur
+        les rôles.
+      </p>
+      <p>
+        Conformément aux exigences de conservation des dossiers médicaux, les dossiers cliniques et de facturation
+        ne sont jamais supprimés définitivement ; ils sont archivés ou marqués comme annulés/inactifs si nécessaire,
+        tout en restant traçables.
+      </p>
+      <p>
+        Les mots de passe sont stockés sous forme chiffrée (hachage) et ne sont jamais accessibles en clair, y
+        compris par le personnel administratif.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">4.</span> Partage des données</h2>
+      <p>
+        Nous ne vendons ni ne louons aucune donnée. Les données ne sont partagées qu'avec :
+      </p>
+      <ul>
+        <li>Les organismes d'assurance ou de prise en charge (CNPS, CSU) dans le cadre de la facturation d'un
+          patient assuré, lorsque cela est requis</li>
+        <li>Les autorités compétentes, si la loi camerounaise l'exige (réquisition judiciaire, obligations de santé
+          publique)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">5.</span> Données des mineurs et nouveau-nés</h2>
+      <p>
+        Dans le cadre du module maternité, des informations relatives à des nouveau-nés et mineurs peuvent être
+        enregistrées (poids de naissance, score d'Apgar, état de santé). Ces données bénéficient des mêmes mesures
+        de protection que celles des autres patients et sont gérées sous la responsabilité du personnel médical et
+        des parents/tuteurs légaux.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">6.</span> Vos droits</h2>
+      <p>
+        Tout patient ou membre du personnel peut demander l'accès à ses données, leur rectification en cas d'erreur,
+        ou des précisions sur leur traitement, en s'adressant directement à la Clinique aux coordonnées ci-dessous.
+        Les demandes de suppression sont traitées dans la limite des obligations légales de conservation des
+        dossiers médicaux et comptables.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">7.</span> Modifications de cette politique</h2>
+      <p>
+        Cette politique peut être mise à jour pour refléter des évolutions de l'application ou de la réglementation.
+        La date de dernière mise à jour figure en haut de cette page.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">8.</span> Contact</h2>
+      <div class="contact-card">
+        <p><strong>Cliniques Sainte Sylvie</strong></p>
+        <p>Yaoundé, Cameroun</p>
+        <p>Email : <a href="mailto:cliniquess@gmail.com">cliniquess@gmail.com</a></p>
+        <p>Téléphone : <a href="tel:+237675527145">+237 675 527 145</a></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- EN -->
+  <div data-lang="en">
+    <section>
+      <p>
+        Cliniques Sainte Sylvie (“the Clinic”, “we”) operates an internal clinic management application used by
+        medical and administrative staff to manage patient care (outpatient consultations, hospitalization,
+        maternity, surgery, laboratory, imaging, pharmacy, and billing). This policy explains what data the
+        application processes, how it is used, retained, and protected.
+      </p>
+      <p>
+        This application is not a public portal: it is used exclusively by authorized Clinic staff. Patients do not
+        create their own accounts — their data is entered and managed by staff as part of their care.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">1.</span> Data we process</h2>
+      <p><strong>Patient data</strong></p>
+      <ul>
+        <li>Identity and contact details (name, date of birth, sex, phone, address)</li>
+        <li>Insurance/coverage numbers (CNPS, Couverture Santé Universelle — CSU) where applicable</li>
+        <li>Clinical records: consultations, diagnoses, prescriptions, hospital stays, maternity records (antenatal
+          visits, deliveries, newborns), laboratory and imaging results</li>
+        <li>Billing and payment information (invoices, payments, payment method)</li>
+        <li>Patient profile photo (optional, added by staff)</li>
+      </ul>
+      <p><strong>Staff data</strong></p>
+      <ul>
+        <li>Identity, contact details, role/function within the Clinic</li>
+        <li>Login credentials and password (stored encrypted, never in plain text)</li>
+        <li>Profile photo (optional, editable by the user themselves)</li>
+      </ul>
+      <p><strong>Technical data</strong></p>
+      <ul>
+        <li>Session cookie required for secure sign-in to the application</li>
+        <li>Technical logs (action timestamps) for security and clinical traceability purposes</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">2.</span> Purposes of processing</h2>
+      <p>Data is used exclusively to:</p>
+      <ul>
+        <li>Provide medical care to patients (consultation, hospitalization, maternity, surgery, laboratory,
+          imaging, pharmacy)</li>
+        <li>Manage billing and payments</li>
+        <li>Administer staff accounts and roles</li>
+        <li>Produce internal statistics and activity reports for the Clinic</li>
+        <li>Ensure security, traceability, and regulatory compliance of records</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3.</span> Retention and security</h2>
+      <p>
+        Data is stored in a secure database, accessible only to authenticated staff according to their role
+        (receptionist, nurse, doctor, pharmacist, laboratory/imaging technician, cashier, manager, administrator).
+        Access to each module is restricted by a role-based permission system.
+      </p>
+      <p>
+        In line with medical record-keeping requirements, clinical and billing records are never permanently
+        deleted; they are archived or flagged as cancelled/inactive when needed, while remaining traceable.
+      </p>
+      <p>
+        Passwords are stored in encrypted (hashed) form and are never accessible in plain text, including to
+        administrative staff.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">4.</span> Data sharing</h2>
+      <p>We do not sell or rent any data. Data is only shared with:</p>
+      <ul>
+        <li>Insurance or coverage bodies (CNPS, CSU) for billing an insured patient, where required</li>
+        <li>Competent authorities, where required by Cameroonian law (court order, public health obligations)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">5.</span> Minors' and newborns' data</h2>
+      <p>
+        As part of the maternity module, information relating to newborns and minors may be recorded (birth weight,
+        Apgar score, health status). This data receives the same protections as other patient data and is managed
+        under the responsibility of medical staff and parents/legal guardians.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">6.</span> Your rights</h2>
+      <p>
+        Any patient or staff member may request access to their data, correction of errors, or clarification on how
+        it is processed, by contacting the Clinic directly using the details below. Deletion requests are handled
+        within the limits of legal medical and accounting record-retention obligations.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">7.</span> Changes to this policy</h2>
+      <p>
+        This policy may be updated to reflect changes to the application or to applicable regulations. The last
+        updated date is shown at the top of this page.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">8.</span> Contact</h2>
+      <div class="contact-card">
+        <p><strong>Cliniques Sainte Sylvie</strong></p>
+        <p>Yaoundé, Cameroon</p>
+        <p>Email: <a href="mailto:cliniquess@gmail.com">cliniquess@gmail.com</a></p>
+        <p>Phone: <a href="tel:+237675527145">+237 675 527 145</a></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <span data-lang="fr">© 2026 Cliniques Sainte Sylvie. Tous droits réservés.</span>
+  <span data-lang="en">© 2026 Cliniques Sainte Sylvie. All rights reserved.</span>
+</footer>
+
+<script>
+  document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var lang = btn.getAttribute('data-set-lang');
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.style.display = el.getAttribute('data-lang') === lang ? '' : 'none';
+      });
+      document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

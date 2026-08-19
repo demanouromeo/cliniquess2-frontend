@@ -94,7 +94,7 @@ export default function Layout() {
             ✕
           </button>
         </div>
-        <nav className="flex-1 space-y-0.5 px-2">
+        <nav className="flex-1 space-y-0.5 overflow-y-auto px-2 pb-4">
           {navItems
             .filter((item) => !item.permission || can(item.permission))
             .map((item) => (
